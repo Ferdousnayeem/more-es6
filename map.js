@@ -1,27 +1,49 @@
-const numbers = [4, 8 , 2 , 3 , 5];
-// const doubled = [];
-// for (const num of numbers) {
-//     const result = num * 2;
-//     doubled.push(result);
-// }
+const numbers = [4, 8, 2, 3, 5];
+// const doubled1 = [];
+// for (number of numbers){
+//     const result = number *2;
+//     doubled1.push(result)
+// };
 
-// console.log(doubled);
+// console.log(doubled1);
 
-const doubled = numbers.map(x => x * 2);
-const fiveTimes = numbers.map(num => num * 5);
-const squared = numbers.map(num => num * num);
+
+const doubleIt = number => number * 2;
+// const doubled2 = numbers.map(doubleIt);
+const doubled2 = numbers.map(number => number * 2);
+
+// console.log(doubled2);
+
+
+const fiveTimes = numbers.map(number => number * 5);
+
+// console.log(fiveTimes);
+
+
+const squared = numbers.map(number => number * number);
 
 // console.log(squared);
 
 
-const friends = ['zaved', 'khan', 'mojumdar', 'chowdhury'];
+const friends = ['Zaved', 'Pavel', 'Noble', 'Kodbel'];
+const nameLength = friends.map(friends => friends.length);
 
-const nameLength = friends.map(name => name.length);
-const firstLetters = friends.map(name => name[0].toLowerCase())
-const result =numbers.map((num, index) => {
-    console.log(num * index);
+const firstLetters = friends.map(friend => friend[0]);
+const lowerCased = friends.map(friend => friend[0].toLocaleLowerCase());
+
+// console.log(nameLength);
+// console.log(firstLetters);
+// console.log(lowerCased);
+
+
+// const result = numbers.map(number => {
+//     console.log(number);
+// });
+
+
+const result = numbers.map((number, index) => {
+    console.log(number*index);
     return index;
-})
+});
 
-// console.log(nameLength, firstLetters);
 console.log(result);
