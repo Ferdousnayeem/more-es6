@@ -11,3 +11,6 @@ for(const number of numbers){
 const total = numbers.reduce((acc, curr) => acc + curr, 0);
 
 console.log(total);
+
+
+
